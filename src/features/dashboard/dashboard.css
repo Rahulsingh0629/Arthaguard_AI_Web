@@ -1,0 +1,14 @@
+.dashboard-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, var(--ag-bg-start), var(--ag-bg-end));
+  overflow: hidden;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding-bottom: 40px;
+}
+
+

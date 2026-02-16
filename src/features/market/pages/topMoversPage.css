@@ -1,0 +1,157 @@
+.movers-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, var(--ag-bg-start), var(--ag-bg-end));
+}
+
+/* ===== PAGE WRAPPER ===== */
+
+.movers-page {
+  flex: 1;
+  padding: 30px;
+  color: white;
+}
+
+/* ===== TITLE ===== */
+
+.movers-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #38bdf8;
+}
+
+/* ===== COLUMNS LAYOUT ===== */
+
+.movers-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .movers-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== TABLE CARD ===== */
+
+.movers-table {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+  max-height: 75vh;
+  overflow-y: auto;
+}
+
+/* Scrollbar styling */
+.movers-table::-webkit-scrollbar {
+  width: 6px;
+}
+
+.movers-table::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+/* ===== SECTION TITLE ===== */
+
+.table-title {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.table-title.up {
+  color: #22c55e;
+}
+
+.table-title.down {
+  color: #ef4444;
+}
+
+/* ===== ROW STYLE ===== */
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  transition: 0.2s ease;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.row:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(4px);
+}
+
+/* LEFT SIDE */
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Rank */
+.rank {
+  font-weight: 600;
+  opacity: 0.7;
+  width: 22px;
+}
+
+/* Logo */
+.logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: white;
+  padding: 2px;
+}
+
+/* Symbol */
+.symbol {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* RIGHT SIDE */
+
+.right {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* COLORS */
+
+.row.up .right {
+  color: #22c55e;
+}
+
+.row.down .right {
+  color: #ef4444;
+}
+
+/* ===== BLINK ANIMATION ===== */
+
+.blink {
+  animation: blinkEffect 0.5s ease-in-out;
+}
+
+@keyframes blinkEffect {
+  0% {
+    background-color: rgba(56, 189, 248, 0.4);
+  }
+  100% {
+    background-color: rgba(255, 255, 255, 0.02);
+  }
+}

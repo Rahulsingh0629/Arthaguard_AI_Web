@@ -1,0 +1,30 @@
+/* RESET DEFAULT BROWSER STYLES */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e2e8f0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ROOT CONTAINER */
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+:root {
+  --ag-bg-start: #0f172a;
+  --ag-bg-end: #020617;
+  --ag-card: #0b1220;
+  --ag-card-2: #111827;
+  --ag-border: #1e293b;
+  --ag-text: #e2e8f0;
+  --ag-muted: #94a3b8;
+  --ag-accent: #38bdf8;
+}
+
+/* OPTIONAL: prevent scrollbars */

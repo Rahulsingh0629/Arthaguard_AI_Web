@@ -1,0 +1,86 @@
+.settings-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #0f172a, #020617);
+}
+
+.settings-content {
+  flex: 1;
+  padding: 26px;
+  color: #dbeafe;
+}
+
+.settings-content h1 {
+  margin: 0;
+  color: #67d3ff;
+}
+
+.settings-subtitle {
+  margin-top: 8px;
+  color: #9fb9cc;
+}
+
+.settings-message {
+  color: #86efac;
+}
+
+.settings-card {
+  margin-top: 14px;
+  background: #060c16;
+  border: 1px solid #1c2c44;
+  border-radius: 14px;
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.settings-card h2 {
+  margin: 2px 0;
+  color: #67d3ff;
+}
+
+.settings-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #0d1524;
+}
+
+.settings-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(130px, 1fr));
+  gap: 12px;
+}
+
+.settings-row label {
+  display: grid;
+  gap: 8px;
+  color: #9fb9cc;
+}
+
+.settings-row select {
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  background: #1e293b;
+  color: #f8fafc;
+}
+
+.settings-card button {
+  margin-top: 6px;
+  border: none;
+  border-radius: 8px;
+  padding: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(90deg, #00eb68, #087731);
+}
+
+@media (max-width: 768px) {
+  .settings-row {
+    grid-template-columns: 1fr;
+  }
+}

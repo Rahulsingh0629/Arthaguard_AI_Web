@@ -1,0 +1,138 @@
+.app-loader {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: radial-gradient(circle at 20% 20%, #16233a, #05080f 60%);
+}
+
+.app-loader-skeleton {
+  position: relative;
+  width: 120px;
+  height: 160px;
+  animation: skeleton-bounce 900ms ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.app-loader-skeleton span {
+  position: absolute;
+  display: block;
+  background: linear-gradient(180deg, #d7e8ff, #84c5ff);
+  border-radius: 999px;
+  box-shadow: 0 0 20px rgba(72, 170, 255, 0.35);
+}
+
+.app-loader-head {
+  width: 28px;
+  height: 28px;
+  left: 46px;
+  top: 6px;
+}
+
+.app-loader-body {
+  width: 14px;
+  height: 58px;
+  left: 53px;
+  top: 34px;
+}
+
+.app-loader-arm {
+  width: 11px;
+  height: 46px;
+  top: 40px;
+  transform-origin: top center;
+}
+
+.app-loader-arm-left {
+  left: 38px;
+  animation: arm-left-wave 700ms ease-in-out infinite alternate;
+}
+
+.app-loader-arm-right {
+  left: 71px;
+  animation: arm-right-wave 700ms ease-in-out infinite alternate;
+}
+
+.app-loader-leg {
+  width: 12px;
+  height: 56px;
+  top: 90px;
+  transform-origin: top center;
+}
+
+.app-loader-leg-left {
+  left: 47px;
+  animation: leg-left-step 650ms ease-in-out infinite alternate;
+}
+
+.app-loader-leg-right {
+  left: 61px;
+  animation: leg-right-step 650ms ease-in-out infinite alternate;
+}
+
+.app-loader-text {
+  margin: 0;
+  color: #d6ecff;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-size: 18px;
+  animation: loader-text-pulse 1s ease-in-out infinite;
+}
+
+@keyframes skeleton-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes arm-left-wave {
+  0% {
+    transform: rotate(25deg);
+  }
+  100% {
+    transform: rotate(-22deg);
+  }
+}
+
+@keyframes arm-right-wave {
+  0% {
+    transform: rotate(-25deg);
+  }
+  100% {
+    transform: rotate(22deg);
+  }
+}
+
+@keyframes leg-left-step {
+  0% {
+    transform: rotate(12deg);
+  }
+  100% {
+    transform: rotate(-10deg);
+  }
+}
+
+@keyframes leg-right-step {
+  0% {
+    transform: rotate(-12deg);
+  }
+  100% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes loader-text-pulse {
+  0%,
+  100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+}

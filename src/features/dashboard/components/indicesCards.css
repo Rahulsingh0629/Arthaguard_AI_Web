@@ -1,0 +1,70 @@
+.indices-section {
+  margin-bottom: 28px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  padding-left: 24px;
+}
+
+.indices-row {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  padding-left: 24px;
+}
+
+.index-card {
+  min-width: 220px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.index-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.index-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.index-logo {
+  font-size: 22px;
+}
+
+.index-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: black;
+}
+
+.index-price {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: black;
+}
+
+.index-change {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.up {
+  color: #16a34a;
+}
+
+.down {
+  color: #dc2626;
+}
